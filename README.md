@@ -18,6 +18,10 @@ Here are some ideas to get you started:
 ### Zed Editor Configuration
 
 ```shell
+Remove-Item -Recurse -Force "$env:APPDATA\Zed", "$env:LOCALAPPDATA\Zed"
+```
+
+```shell
 rm -rf ~/.cache/zed ~/.config/zed ~/.local/share/zed
 ```
 
@@ -34,6 +38,9 @@ rm -rf ~/.cache/zed ~/.config/zed ~/.local/share/zed
   "autosave": "on_focus_change",
   "format_on_save": "on",
   "line_ending": "enforce_lf",
+  "git_panel": {
+    "group_by": "staging",
+  },
   "ui_font_size": 16,
   "buffer_font_size": 15,
   "icon_theme": "Catppuccin Mocha",
